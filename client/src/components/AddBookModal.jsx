@@ -63,7 +63,7 @@ function AddBookModal({ onClose }) {
     console.log(formData);
     await addBook(formData);
 
-    // onClose();
+    onClose();
   };
 
   const handleImageUpload = (e) => {
